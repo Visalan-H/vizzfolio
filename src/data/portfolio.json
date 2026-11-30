@@ -352,6 +352,19 @@
       "image": null
     },
     {
+      "title": "Savings Jars",
+      "complaint": "Small savings never feel like progress",
+      "fact": "Jars that fill",
+      "description": "Log small savings and watch a jar fill for each thing you want. Rename, reprice or mark a jar as bought. It works offline and installs on your phone like an app.",
+      "tags": [
+        "JavaScript",
+        "PWA",
+        "Service Worker"
+      ],
+      "live": "https://save.visalan.me",
+      "image": null
+    },
+    {
       "title": "Read Instead",
       "complaint": "One Reel turns into an hour of Reels",
       "fact": "Reels to books",
