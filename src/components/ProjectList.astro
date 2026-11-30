@@ -176,7 +176,7 @@ const getImage = (key?: string | null) => {
                 </a>
               )}
               {item.download && (
-                <a class="tracker-link is-primary" href={item.download.url} rel="noreferrer">
+                <a class="tracker-link is-primary" href={item.download.url} rel="noreferrer" aria-label={`${item.download.label}, ${item.title}`}>
                   {item.download.label}
                   <Icon
                     name="lucide:download"
