@@ -12,6 +12,7 @@ interface Item {
   description: string;
   live?: string;
   source?: string;
+  download?: { label: string; url: string };
   tags: string[];
   stats?: string[];
   image?: string | null;
@@ -170,6 +171,16 @@ const getImage = (key?: string | null) => {
                   <Icon
                     name="lucide:arrow-up-right"
                     class="tracker-link-arrow h-3.5 w-3.5 shrink-0"
+                    aria-hidden="true"
+                  />
+                </a>
+              )}
+              {item.download && (
+                <a class="tracker-link is-primary" href={item.download.url} rel="noreferrer" aria-label={`${item.download.label}, ${item.title}`}>
+                  {item.download.label}
+                  <Icon
+                    name="lucide:download"
+                    class="h-3.5 w-3.5 shrink-0"
                     aria-hidden="true"
                   />
                 </a>
