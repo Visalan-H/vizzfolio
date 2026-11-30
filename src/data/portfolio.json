@@ -22,6 +22,10 @@
       "href": "#extensions"
     },
     {
+      "name": "Apps",
+      "href": "#apps"
+    },
+    {
       "name": "NPM Packages",
       "href": "#npm-packages"
     },
@@ -38,6 +42,7 @@
     "projects": "I build web stuff in the hope that it makes someone's life slightly less annoying. Here are some projects.",
     "college": "Every project here started with someone complaining in a corridor. Usually me.",
     "extensions": "Browser helpers that promise one feature and deliver three new buttons you don't need.",
+    "apps": "Apps I built to fix my own bad habits. The habits are still winning.",
     "npm-packages": "I occasionally throw code at NPM that approximately 7 people find useful. Here's some stuff I've made.",
     "experience": "I haven't worked anywhere officially yet, but my GitHub isn't empty. Looking for someone to fix that first part. Interested?",
     "education": "Currently sitting through engineering classes while learning way more from side projects."
@@ -328,6 +333,71 @@
       "image": "leetcode-cmdk"
     }
   ],
+  "apps": [
+    {
+      "title": "Loud Alarm",
+      "complaint": "Snoozing through every alarm I set",
+      "fact": "Maths to stop it",
+      "description": "An Android alarm that keeps ringing until you solve three addition problems. Snooze and stop stay locked, the volume keys do nothing, and alarms survive a reboot.",
+      "tags": [
+        "Kotlin",
+        "Android",
+        "AlarmManager"
+      ],
+      "source": "https://github.com/Visalan-H/loud-alarm",
+      "download": {
+        "label": "Download APK",
+        "url": "https://github.com/Visalan-H/loud-alarm/releases/download/v1.0/loud-alarm-v1.0.apk"
+      },
+      "image": null
+    },
+    {
+      "title": "Read Instead",
+      "complaint": "One Reel turns into an hour of Reels",
+      "fact": "Reels to books",
+      "description": "Covers Instagram Reels with a calm screen and offers your PDF library instead. Keep watching and you type a random sentence first to earn 5 minutes. Chats, feed and stories stay untouched.",
+      "tags": [
+        "Kotlin",
+        "Android",
+        "Accessibility Service"
+      ],
+      "image": null
+    },
+    {
+      "title": "Bloom",
+      "complaint": "Forgetting to drink water all day",
+      "fact": "Living flower",
+      "description": "Full-screen hydration reminders with a living flower. It wilts if you skip water and thrives when you drink.",
+      "tags": [
+        "Flutter",
+        "Node.js",
+        "MongoDB",
+        "Firebase Cloud Messaging"
+      ],
+      "source": "https://github.com/Visalan-H/bloom",
+      "download": {
+        "label": "Download APK",
+        "url": "https://github.com/Visalan-H/bloom/releases/latest/download/app-arm64-v8a-release.apk"
+      },
+      "image": null
+    },
+    {
+      "title": "DeadKeys",
+      "complaint": "Six laptop keys died at once",
+      "fact": "Caps Lock remap",
+      "description": "Hold Caps Lock and press the key next to a dead one to type it. It got a ThinkPad with dead 2, W, S, X, O and 9 keys typing again in a minute.",
+      "tags": [
+        "Go",
+        "Windows"
+      ],
+      "source": "https://github.com/Visalan-H/Keyboard-issue-lenovo",
+      "download": {
+        "label": "Download for Windows",
+        "url": "https://github.com/Visalan-H/Keyboard-issue-lenovo/releases/download/v0.1.2/deadkeys.exe"
+      },
+      "image": null
+    }
+  ],
   "extensionsArchive": [
     {
       "year": "2025",
@@ -370,19 +440,6 @@
       ],
       "link": "https://shadey.vercel.app/",
       "image": "shadey"
-    },
-    {
-      "year": "2026",
-      "title": "Bloom",
-      "description": "Full-screen hydration reminders with a living flower. It wilts if you skip water and thrives when you drink.",
-      "tech": [
-        "Flutter",
-        "Node.js",
-        "MongoDB",
-        "Firebase Cloud Messaging"
-      ],
-      "link": "https://github.com/Visalan-H/bloom",
-      "image": null
     },
     {
       "year": "2026",
