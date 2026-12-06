@@ -229,6 +229,41 @@
   ],
   "projects": [
     {
+      "title": "GitReady",
+      "complaint": "Messy commit history makes good repos look bad",
+      "fact": "Backup first",
+      "description": "Sign in with GitHub, pick a repo, and fix vague messages, wrong emails, AI co-author lines and bad dates. It backs up your old history before every push.",
+      "live": "https://gitready.visalan.me/",
+      "source": "https://github.com/Visalan-H/git-ready",
+      "tags": [
+        "React",
+        "Express",
+        "MongoDB",
+        "Docker",
+        "Azure",
+        "GitHub OAuth"
+      ],
+      "stats": [],
+      "image": "gitready"
+    },
+    {
+      "title": "Git Wrapped",
+      "complaint": "GitHub has no year-in-review",
+      "fact": "11 slides",
+      "description": "Type any GitHub username and get that year in code as a tap-through story with music, plus a card you can post. No sign-up.",
+      "live": "https://git.visalan.me/",
+      "source": "https://github.com/Visalan-H/git-wrapped",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Express",
+        "PostgreSQL",
+        "GitHub GraphQL"
+      ],
+      "stats": [],
+      "image": "gitwrapped"
+    },
+    {
       "title": "Vizzible",
       "complaint": "Coding profiles are split across three sites",
       "fact": "One link",
