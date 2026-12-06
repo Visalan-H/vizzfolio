@@ -1,6 +1,6 @@
 ---
 import ProjectList from "./ProjectList.astro";
-import { apps, extensions, sectionDescriptions } from "../data/portfolio.json";
+import { apps, college, extensions, projects, sectionDescriptions } from "../data/portfolio.json";
 ---
 
 <section
@@ -21,6 +21,6 @@ import { apps, extensions, sectionDescriptions } from "../data/portfolio.json";
     </p>
   </div>
   <div>
-    <ProjectList items={apps} repo="visalan/apps" firstIssue={11 + extensions.length} />
+    <ProjectList items={apps} repo="visalan/apps" firstIssue={college.length + projects.length + extensions.length + 1} />
   </div>
 </section>
