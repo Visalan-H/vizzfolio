@@ -1,7 +1,7 @@
 ---
 import { Icon } from "astro-icon/components";
 import ProjectList from "./ProjectList.astro";
-import { projects, sectionDescriptions } from "../data/portfolio.json";
+import { college, projects, sectionDescriptions } from "../data/portfolio.json";
 ---
 
 <section
@@ -22,7 +22,7 @@ import { projects, sectionDescriptions } from "../data/portfolio.json";
     </p>
   </div>
   <div>
-    <ProjectList items={projects} repo="visalan/personal" firstIssue={8} />
+    <ProjectList items={projects} repo="visalan/personal" firstIssue={college.length + 1} />
   </div>
   <div class="mt-6">
     <a
