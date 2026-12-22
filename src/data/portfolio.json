@@ -229,6 +229,21 @@
   ],
   "projects": [
     {
+      "title": "Saveetha Campus Tour",
+      "complaint": "Campus maps don't show you where to walk",
+      "fact": "Walk mode",
+      "description": "Fly over or walk through a 3D model of the engineering campus, from the gate to the classrooms, the lab and the canteen. It runs in the browser.",
+      "live": "https://campus.visalan.me/",
+      "source": "https://github.com/Visalan-H/saveetha-campus-tour",
+      "tags": [
+        "Three.js",
+        "JavaScript",
+        "esbuild"
+      ],
+      "stats": [],
+      "image": "campus"
+    },
+    {
       "title": "GitReady",
       "complaint": "Messy commit history makes good repos look bad",
       "fact": "Backup first",
